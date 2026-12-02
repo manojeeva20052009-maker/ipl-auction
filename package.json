@@ -1,0 +1,12 @@
+{
+  "name": "boundary-ipl-auction",
+  "version": "2.0.0",
+  "description": "Real-time multiplayer & AI-powered IPL Auction Room (Mega 2025 & Mini 2026)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

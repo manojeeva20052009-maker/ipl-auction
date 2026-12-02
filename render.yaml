@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: boundary-ipl-auction
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
